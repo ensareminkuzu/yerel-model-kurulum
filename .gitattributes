@@ -1,0 +1,3 @@
+# Betikler bayt bayt ayni kalsin, satir sonlari degismesin
+*.bat -text
+*.ps1 -text
